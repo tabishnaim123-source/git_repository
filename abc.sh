@@ -1,3 +1,3 @@
 #!/bin/bash
 #Addition
-echo "Wwlcome to addition"
+echo "Wwlcome to additions"
